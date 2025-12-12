@@ -1,0 +1,49 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "VGA_VS",
+					"strict" : false
+				},
+				{
+					"name" : "VGA_HS",
+					"strict" : false
+				},
+				{
+					"name" : "VGA_B[3]",
+					"strict" : false
+				},
+				{
+					"name" : "VGA_G[3]",
+					"strict" : false
+				},
+				{
+					"name" : "VGA_R[3]",
+					"strict" : false
+				},
+				{
+					"name" : "clock",
+					"strict" : false
+				},
+				{
+					"name" : "start_button",
+					"strict" : false
+				},
+				{
+					"name" : "click",
+					"strict" : false
+				},
+				{
+					"name" : "mode1",
+					"strict" : false
+				},
+				{
+					"name" : "mode2",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
